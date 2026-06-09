@@ -1,0 +1,31 @@
+# Node dependencies and build artifacts
+node_modules/
+dist/
+.next/
+out/
+.expo/
+web-build/
+tsconfig.tsbuildinfo
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files and keys
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db

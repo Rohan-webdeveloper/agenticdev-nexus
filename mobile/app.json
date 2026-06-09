@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "AgenticDev Nexus",
+    "slug": "agenticdev-nexus-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark"
+  }
+}
